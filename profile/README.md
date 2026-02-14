@@ -1,15 +1,6 @@
 <!-- CENTERED HEADER -->
 <div align="center">
-  <table>
-    <tr>
-      <td style="border: none;">
-        <img src="https://github.com/user-attachments/assets/2e8fbac4-2ea9-4b9c-899c-a61d1aa47721" width="90" height="90" alt="iridium" />
-      </td>
-      <td style="border: none; vertical-align: middle; padding-left: 10px;">
         <h1>Iridium</h1>
-      </td>
-    </tr>
-  </table>
   <p><b>Systems Research & Developer Infrastructure Lab.</b></p>
   
   <p>
